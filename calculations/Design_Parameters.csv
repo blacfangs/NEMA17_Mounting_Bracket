@@ -1,0 +1,32 @@
+parameter,value,unit,source,description
+motor_face,42.3,mm,Motor drawing (max),Motor square frame
+motor_len,48.0,mm,Motor drawing (max),Motor body length
+hole_pitch,31.0,mm,Motor drawing (+/-0.2),"Motor screw spacing, square"
+hole_d,3.6,mm,"Design (ISO 273 coarse, M3)",Motor screw clearance hole
+pilot_d,22.2,mm,Design (pilot is 22 -0.05/0),Pilot locating bore
+face_t,4.0,mm,Design,Face plate thickness
+base_t,5.0,mm,Design,Base plate thickness
+face_w,52.0,mm,Design,Face plate width
+face_top,22.0,mm,Design,Face plate height above shaft axis
+shaft_h,30.0,mm,Design,Shaft axis height above base underside
+base_w,76.0,mm,Design,Base width
+base_d,50.0,mm,Design,"Base depth, front face to rear edge"
+gusset_t,4.0,mm,Design,Gusset thickness
+gusset_run,28.0,mm,Design,Gusset length along base from motor face
+gusset_rise,30.0,mm,Design,Gusset height above base top
+fillet_r,3.0,mm,Design,Internal corner radius
+slot_w,4.5,mm,"Design (ISO 273 medium, M4)",Base slot width
+slot_len,10.0,mm,Design,Base slot overall length
+slot_px,64.0,mm,Design,Slot spacing in X
+slot_y1,8.0,mm,Design,Front slot centre from motor face
+slot_py,26.0,mm,Design,Slot spacing in Y
+cham_base,2.0,mm,Design,Base plan-view corner chamfer
+cham_top,3.0,mm,Design,Face plate top corner chamfer
+holding_torque,0.59,N.m,Motor drawing,Reference motor 17HS19-2004S1
+shaft_d,5,mm,Motor drawing (0/-0.012),Reference motor 17HS19-2004S1
+shaft_len,24,mm,Motor drawing (+/-1),Reference motor 17HS19-2004S1
+pilot_boss_d,22,mm,Motor drawing (0/-0.05),Reference motor 17HS19-2004S1
+pilot_boss_h,2,mm,Motor drawing,Reference motor 17HS19-2004S1
+thread_depth_min,4.5,mm,Motor drawing,Reference motor 17HS19-2004S1
+motor_mass,0.39,kg,Distributor listing; not from drawing,Reference motor 17HS19-2004S1
+shaft_note_load,21,N,Drawing note at 20 mm; meaning interpreted as radial limit,Reference motor 17HS19-2004S1
